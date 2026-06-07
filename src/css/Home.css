@@ -1,0 +1,30 @@
+ul {
+    list-style: none;
+    display: inline;
+}
+
+.nav-item {
+    display: inline;
+    padding: 10px;
+
+}
+
+.logo {
+    height: 100;
+    color: red;
+    display: inline;
+}
+
+nav {
+    display: inline;
+}
+
+.logo-box {
+    height: 100;
+    display: inline;
+    background-color: red;
+}
+
+.intro {
+    display: inline;
+}

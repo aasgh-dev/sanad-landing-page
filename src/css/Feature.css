@@ -1,0 +1,35 @@
+.feature-card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.features-container {
+    display: grid;
+    /* تنشئ أعمدة بجانب بعضها تلقائياً بحجم لا يقل عن 250 بكسل وتتوزع بالتساوي */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+    padding: 20px;
+    direction: rtl;
+    /* لضمان الترتيب من اليمين لليسار */
+}
+
+.card-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: bold;
+
+}
+
+.card-subtitle {
+    font-size: 14px;
+    font-weight: 100;
+}
